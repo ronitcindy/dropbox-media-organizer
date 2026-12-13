@@ -1,0 +1,11 @@
+# Your real SKU list and generated output stay local
+skus.txt
+*_log.txt
+_audit_report*.csv
+demo/Product Media/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
