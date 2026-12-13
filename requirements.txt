@@ -1,0 +1,2 @@
+Pillow>=10.0    # step5_audit.py (image dimensions)
+pytest>=8.0     # tests

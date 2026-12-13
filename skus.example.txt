@@ -1,0 +1,8 @@
+# Known product SKUs, one per line. Copy this file to skus.txt and edit it.
+# sort_inbox.py only files an image under a SKU listed here, so random
+# numbers in file names (dates, sizes, photo IDs) are never mistaken for SKUs.
+101
+102
+103
+1050
+10501
